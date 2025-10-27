@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Devolución de Salón</title>
+    
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                   <li class="nav-item">
+                     <a href="dasboard-agente" style="text-decoration: none; color: inherit;">
+                     <span class="icon">🏠</span> Dashboard
+                     </a>
+                    </li>
+                    <li class="nav-item"><span class="icon">🗓️</span> Mis Eventos</li>
+                    <li class="nav-item"><span class="icon">🏛️</span> Salones</li>
+                    <li class="nav-item"><span class="icon">🪑</span> Mesas y Sillas</li>
+                    <li class="nav-item"><span class="icon">🧺</span> Mantelería</li>
+                    <li class="nav-item"><span class="icon">🎫</span> Venta de Boletos</li>
+                    <li class="nav-item"><span class="icon">✅</span> Control de Asistencia</li>
+                    <li class="nav-item"><span class="icon">📢</span> Publicidad</li>
+                    <li class="nav-item current-page"><span class="icon">↩️</span> Devolución de Salón</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Control de Devolución de Salón</h1>
+            </header>
+
+            <div class="checklist-section card">
+                <h3>Checklist de Devolución</h3>
+                
+                <div class="checklist-grid">
+                    
+                    <div class="checklist-column">
+                        <h4>Estado del Salón</h4>
+                        <label class="checkbox-item"><input type="checkbox" checked> Limpieza general completada</label>
+                        <label class="checkbox-item"><input type="checkbox"> Pisos barridos y trapeados</label>
+                        <label class="checkbox-item"><input type="checkbox" checked> Baños limpiados</label>
+                        <label class="checkbox-item"><input type="checkbox"> Basura retirada</label>
+                    </div>
+
+                    <div class="checklist-column">
+                        <h4>Mobiliario y Equipo</h4>
+                        <label class="checkbox-item"><input type="checkbox"> Mesas recogidas y apiladas</label>
+                        <label class="checkbox-item"><input type="checkbox" checked> Sillas organizadas</label>
+                        <label class="checkbox-item"><input type="checkbox"> Mantelería retirada</label>
+                        <label class="checkbox-item"><input type="checkbox"> Equipo de sonido desconectado</label>
+                    </div>
+                </div>
+
+                <div class="observations-group">
+                    <h4>Observaciones</h4>
+                    <textarea placeholder="Agregar comentarios sobre el estado del salón..."></textarea>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="confirm-btn">Confirmar Devolución</button>
+                    <button class="report-btn">Reportar Daños</button>
+                </div>
+            </div>
+
+            <div class="history-section">
+                <h3>Historial de Devoluciones</h3>
+                
+                <div class="history-item complete-status">
+                    <p class="salon-event">Salón Cristal - Boda Elegante</p>
+                    <p class="details">Devuelto el 2024-02-10 • Sin observaciones</p>
+                    <span class="status-tag complete">✅ Completo</span>
+                </div>
+
+                <div class="history-item warning-status">
+                    <p class="salon-event">Salón Imperial - Fiesta Corporativa</p>
+                    <p class="details">Devuelto el 2024-02-08 • Daño menor en mesa</p>
+                    <span class="status-tag warning">⚠️ Con observaciones</span>
+                </div>
+                
+                </div>
+        </main>
+    </div>
+</body>
+</html>

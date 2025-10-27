@@ -1,0 +1,109 @@
+<div id="createEventModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Crear Nuevo Evento</h2>
+                <button class="close-btn" onclick="closeModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <form class="event-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombreEvento">Nombre del Evento</label>
+                        <input type="text" id="nombreEvento" placeholder="Ej: Boda de María y Juan">
+                    </div>
+                    <div class="form-group">
+                        <label for="tipoEvento">Tipo de Evento</label>
+                        <select id="tipoEvento">
+                            <option value="">Seleccionar tipo</option>
+                            <option value="boda">Boda</option>
+                            <option value="quince">Quinceañera</option>
+                            <option value="corporativo">Corporativo</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fechaEvento">Fecha del Evento</label>
+                        <div class="input-with-icon">
+                            <input type="text" id="fechaEvento" placeholder="dd/mm/aaaa" onfocus="(this.type='date')" onblur="(this.type='text')" />
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="horaInicio">Hora de Inicio</label>
+                        <div class="input-with-icon">
+                            <input type="time" id="horaInicio" placeholder="--:--" />
+                            <i class="fas fa-clock"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row full-width">
+                    <div class="form-group">
+                        <label for="salon">Salón</label>
+                        <select id="salon">
+                            <option value="">Seleccionar salón</option>
+                            <option value="cristal">Salón Cristal</option>
+                            <option value="imperial">Salón Imperial</option>
+                            <option value="rosa">Salón Rosa</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="invitados">Número de Invitados</label>
+                        <input type="number" id="invitados" value="150">
+                    </div>
+                    <div class="form-group">
+                        <label for="presupuesto">Presupuesto</label>
+                        <input type="number" id="presupuesto" value="5000">
+                    </div>
+                </div>
+
+                <div class="form-row full-width">
+                    <div class="form-group">
+                        <label for="descripcion">Descripción</label>
+                        <textarea id="descripcion" rows="4" placeholder="Detalles adicionales del evento..."></textarea>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="cliente">Cliente</label>
+                        <input type="text" id="cliente" placeholder="Nombre del cliente">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" placeholder="555-0123">
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn primary-btn-modal">Crear Evento</button>
+                    <button type="button" class="btn secondary-btn-modal" onclick="closeModal()">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script>
+        // Función para abrir el modal (llamar desde el botón 'Crear Evento' del dashboard)
+        function openModal() {
+            document.getElementById('createEventModal').style.display = 'flex';
+        }
+
+        // Función para cerrar el modal (llamar desde el botón 'Cancelar' y el icono 'x')
+        function closeModal() {
+            document.getElementById('createEventModal').style.display = 'none';
+        }
+
+        // Asignar la función openModal al botón principal del dashboard
+        document.querySelector('.create-event-btn').onclick = openModal;
+
+        // Por defecto, lo ocultamos al cargar
+        closeModal(); 
+    </script>
+

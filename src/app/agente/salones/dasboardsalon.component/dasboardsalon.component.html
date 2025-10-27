@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Salones - Dashboard</title>
+    
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li class="nav-item active">
+                   <a href="dasboard-agente" style="text-decoration: none; color: inherit;">
+                   <span class="icon">🏠</span> Dashboard
+                   </a>
+                    </li>
+                    
+                    <li class="nav-item active"><span class="icon">🏠</span> Dashboard</li>
+                    <li class="nav-item"><span class="icon">🗓️</span> Mis Eventos</li>
+                    <li class="nav-item current-page"><span class="icon">🏛️</span> Salones</li>
+                    <li class="nav-item"><span class="icon">🪑</span> Mesas y Sillas</li>
+                    <li class="nav-item"><span class="icon">🧺</span> Mantelería</li>
+                    <li class="nav-item"><span class="icon">🎫</span> Venta de Boletos</li>
+                    <li class="nav-item"><span class="icon">✅</span> Control de Asistencia</li>
+                    <li class="nav-item"><span class="icon">📢</span> Publicidad</li>
+                    <li class="nav-item"><span class="icon">↩️</span> Devolución de Salón</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Gestión de Salones</h1>
+                <button class="add-salon-btn">+ Agregar Salón</button>
+            </header>
+
+            <div class="salon-list">
+                <div class="salon-card">
+                    <div class="image-container">
+                        <img src="salon_cristal.jpg" alt="Salón Cristal">
+                        <span class="status available">Disponible</span>
+                        <button class="gallery-btn">Ver Galería</button>
+                    </div>
+                    <div class="card-body">
+                        <h2>Salón Cristal</h2>
+                        <p><span class="icon">👥</span> Capacidad: **200** personas</p>
+                        <p><span class="icon">🍽️</span> Mesas: **20**</p>
+                        <div class="card-actions">
+                            <button class="action-btn manage-btn">Gestionar</button>
+                            <button class="action-btn edit-btn">Editar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="salon-card">
+                    <div class="image-container">
+                        <img src="salon_imperial.jpg" alt="Salón Imperial">
+                        <span class="status occupied">Ocupado</span>
+                        <button class="gallery-btn">Ver Galería</button>
+                    </div>
+                    <div class="card-body">
+                        <h2>Salón Imperial</h2>
+                        <p><span class="icon">👥</span> Capacidad: **300** personas</p>
+                        <p><span class="icon">🍽️</span> Mesas: **30**</p>
+                        <div class="card-actions">
+                            <button class="action-btn manage-btn">Gestionar</button>
+                            <button class="action-btn edit-btn">Editar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="salon-card">
+                    <div class="image-container">
+                        <img src="salon_rosa.jpg" alt="Salón Rosa">
+                        <span class="status available">Disponible</span>
+                        <button class="gallery-btn">Ver Galería</button>
+                    </div>
+                    <div class="card-body">
+                        <h2>Salón Rosa</h2>
+                        <p><span class="icon">👥</span> Capacidad: **150** personas</p>
+                        <p><span class="icon">🍽️</span> Mesas: **15**</p>
+                        <div class="card-actions">
+                            <button class="action-btn manage-btn">Gestionar</button>
+                            <button class="action-btn edit-btn">Editar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>

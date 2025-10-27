@@ -1,0 +1,241 @@
+/* Variables para Colores */
+:root {
+    --primary-purple: #8a2be2; /* Azul Violeta / Morado principal */
+    --light-purple: #9932cc;
+    --text-dark: #333;
+    --text-light: #f4f4f4;
+    --border-color: #ddd;
+    --cancel-btn-bg: #e0e0e0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ---------------------------------- */
+/* Modal y Contenido */
+/* ---------------------------------- */
+
+.modal-backdrop {
+    /* Simula el fondo oscuro que usualmente tiene un modal */
+    /* position: fixed; top: 0; left: 0; width: 100%; height: 100%; */
+    /* background-color: rgba(0, 0, 0, 0.5); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 650px; /* Ancho máximo similar al del ejemplo */
+    padding: 30px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.modal-header h2 {
+    font-size: 24px;
+    color: var(--text-dark);
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 30px;
+    color: #999;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+}
+
+/* ---------------------------------- */
+/* Formulario y Campos */
+/* ---------------------------------- */
+
+.salon-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 25px; /* Espacio vertical y horizontal entre filas/columnas */
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1; /* Ocupa el espacio disponible en la fila */
+}
+
+.form-row {
+    display: flex;
+    gap: 25px;
+    width: 100%;
+}
+
+.form-group.full-width {
+    flex: none; /* Deshabilita el flex para ocupar todo el ancho */
+    width: 100%;
+}
+
+.salon-form label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--text-dark);
+    font-size: 14px;
+}
+
+.salon-form input[type="text"],
+.salon-form input[type="number"],
+.salon-form select,
+.salon-form textarea {
+    padding: 10px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 15px;
+    color: #555;
+    transition: border-color 0.3s;
+}
+
+.salon-form input:focus,
+.salon-form select:focus,
+.salon-form textarea:focus {
+    border-color: var(--primary-purple);
+    outline: none;
+}
+
+.salon-form textarea {
+    resize: vertical;
+}
+
+/* Estilos de Checkbox para Características */
+
+.features-group label {
+    margin-bottom: 15px;
+}
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+    gap: 10px 20px;
+    margin-top: 5px;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    font-size: 14px;
+    color: #555;
+    cursor: pointer;
+}
+
+.checkbox-item input[type="checkbox"] {
+    margin-right: 8px;
+    transform: scale(1.1);
+    /* Estilo para checkox personalizado */
+    appearance: none;
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999;
+    border-radius: 3px;
+    position: relative;
+    cursor: pointer;
+}
+
+.checkbox-item input[type="checkbox"]:checked {
+    background-color: var(--primary-purple);
+    border-color: var(--primary-purple);
+}
+
+.checkbox-item input[type="checkbox"]:checked::after {
+    content: '✓';
+    color: white;
+    font-size: 12px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* ---------------------------------- */
+/* Botones de Acción */
+/* ---------------------------------- */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end; /* Alineación a la derecha según el ejemplo */
+    gap: 15px;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+.btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, opacity 0.2s;
+}
+
+.primary-btn {
+    background-color: var(--primary-purple);
+    color: var(--text-light);
+    /* Un ligero gradiente para simular el brillo del diseño */
+    background: linear-gradient(90deg, #9932cc 0%, #8a2be2 100%);
+    box-shadow: 0 4px 10px rgba(138, 43, 226, 0.4);
+}
+
+.primary-btn:hover {
+    opacity: 0.9;
+}
+
+.secondary-btn {
+    background-color: var(--cancel-btn-bg);
+    color: var(--text-dark);
+}
+
+.secondary-btn:hover {
+    background-color: #cacaca;
+}
+
+/* Media Query para Responsividad (ej. en móviles) */
+@media (max-width: 600px) {
+    .modal-content {
+        padding: 20px;
+        margin: 10px;
+    }
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .checkbox-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 columnas en pantallas pequeñas */
+    }
+    .form-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .btn {
+        width: 100%;
+    }
+}

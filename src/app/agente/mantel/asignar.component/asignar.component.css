@@ -1,0 +1,160 @@
+/* Variables para Colores */
+:root {
+    --primary-purple: #9932cc; /* Morado principal */
+    --text-dark: #333;
+    --text-light: #f4f4f4;
+    --border-color: #ddd;
+    --cancel-btn-bg: #e0e0e0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ---------------------------------- */
+/* Modal y Contenido */
+/* ---------------------------------- */
+
+.modal-backdrop {
+    /* Mantiene el modal centrado */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px; /* Tamaño pequeño para este modal */
+    padding: 25px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.modal-header h2 {
+    font-size: 18px;
+    color: var(--text-dark);
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 30px;
+    color: #999;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+}
+
+/* ---------------------------------- */
+/* Formulario y Campos */
+/* ---------------------------------- */
+
+.asignar-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.asignar-form label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--text-dark);
+    font-size: 14px;
+}
+
+.asignar-form select {
+    padding: 10px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 15px;
+    color: #555;
+    transition: border-color 0.3s;
+    /* Estilo para el icono del select */
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2212%22%20height%3D%2212%22%20viewBox%3D%220%200%2012%2012%22%3E%3Cpath%20fill%3D%22%23666%22%20d%3D%22M10%203.5L6%207.5L2%203.5L1%204.5L6%209.5L11%204.5Z%22%2F%3E%3C%2Fsvg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    padding-right: 30px;
+}
+
+.asignar-form select:focus {
+    border-color: var(--primary-purple);
+    outline: none;
+}
+
+/* ---------------------------------- */
+/* Botones de Acción */
+/* ---------------------------------- */
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 10px;
+}
+
+.btn {
+    flex: 1; /* Para que ambos botones tengan el mismo ancho */
+    padding: 12px 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, opacity 0.2s;
+}
+
+.primary-btn {
+    background-color: var(--primary-purple);
+    color: var(--text-light);
+    box-shadow: 0 4px 8px rgba(153, 50, 204, 0.4);
+}
+
+.primary-btn:hover {
+    opacity: 0.9;
+}
+
+.secondary-btn {
+    background-color: var(--cancel-btn-bg);
+    color: var(--text-dark);
+}
+
+.secondary-btn:hover {
+    background-color: #cacaca;
+}
+
+/* Media Query para Responsividad */
+@media (max-width: 450px) {
+    .modal-content {
+        margin: 15px;
+    }
+    .form-actions {
+        flex-direction: column;
+    }
+}

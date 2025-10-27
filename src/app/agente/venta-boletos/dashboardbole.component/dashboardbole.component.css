@@ -1,0 +1,236 @@
+/* Variables para colores */
+:root {
+    --sidebar-bg-start: #2a1a4a;
+    --sidebar-bg-end: #0a041f;
+    --text-color-light: #f4f4f4;
+    --main-bg: #4b0082; /* Fondo principal morado oscuro/púrpura */
+    --card-bg: #fff;
+    --btn-purple: #9932cc;
+    --btn-edit: #cccccc;
+    --progress-fill: #9932cc;
+    --progress-bg: #e0e0e0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--main-bg);
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ---------------------------------- */
+/* BARRA LATERAL (Sidebar - Estilos base) */
+/* ---------------------------------- */
+
+.sidebar {
+    width: 250px;
+    background: linear-gradient(180deg, var(--sidebar-bg-start) 0%, var(--sidebar-bg-end) 100%);
+    color: var(--text-color-light);
+    padding-top: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+    cursor: pointer;
+    font-size: 16px;
+    opacity: 0.8;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+.nav-item.current-page {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-left: 4px solid var(--text-color-light);
+    padding-left: 21px;
+}
+
+.nav-item .icon {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+
+/* ---------------------------------- */
+/* CONTENIDO PRINCIPAL */
+/* ---------------------------------- */
+
+.main-content {
+    flex-grow: 1;
+    padding: 30px;
+    background-color: transparent; /* Fondo principal oscuro */
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.main-header h1 {
+    font-size: 28px;
+    color: var(--text-color-light);
+}
+
+.create-ticket-btn {
+    background-color: var(--btn-purple);
+    color: var(--text-color-light);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.create-ticket-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.ticket-list {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+/* ---------------------------------- */
+/* TARJETAS DE BOLETO */
+/* ---------------------------------- */
+
+.ticket-card {
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: calc(33.333% - 17px);
+    min-width: 250px;
+    padding: 20px;
+}
+
+.ticket-card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.ticket-type {
+    font-size: 16px;
+    color: var(--btn-purple);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.ticket-type strong {
+    color: #333;
+}
+
+.sales-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.sales-info .percentage.full {
+    color: var(--status-available); /* Verde para 100% */
+    font-weight: bold;
+}
+
+/* Barra de Progreso */
+.progress-bar {
+    height: 8px;
+    background-color: var(--progress-bg);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: var(--progress-fill);
+    transition: width 0.4s ease;
+}
+
+.progress-fill.full {
+    background-color: var(--status-available); /* Verde para 100% */
+}
+
+/* Botones de Acción */
+.card-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.action-btn {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: opacity 0.2s;
+}
+
+.action-btn:hover {
+    opacity: 0.9;
+}
+
+.sell-btn {
+    background-color: var(--btn-purple);
+    color: var(--text-color-light);
+}
+
+.edit-btn {
+    background-color: var(--btn-edit);
+    color: #333;
+}
+
+/* Media Queries para Responsividad */
+
+@media (max-width: 1200px) {
+    .ticket-card {
+        width: calc(50% - 13px); /* 2 tarjetas por fila */
+    }
+}
+
+@media (max-width: 800px) {
+    .ticket-card {
+        width: 100%; /* 1 tarjeta por fila */
+    }
+    .dashboard-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+    }
+    .sidebar nav ul {
+        display: flex;
+        overflow-x: auto;
+    }
+    .nav-item {
+        white-space: nowrap;
+    }
+}

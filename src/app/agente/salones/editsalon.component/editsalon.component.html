@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Editar Salón</title>
+    
+</head>
+<body>
+    <div class="modal-backdrop">
+        <div class="modal-content">
+            <header class="modal-header">
+                <h2>Editar Salón</h2>
+                <button class="close-btn">&times;</button>
+            </header>
+
+            <form class="salon-form">
+                <div class="form-group full-width">
+                    <label for="nombre">Nombre del Salón</label>
+                    <input type="text" id="nombre" name="nombre" value="Salón Cristal">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="capacidad">Capacidad Máxima</label>
+                        <input type="number" id="capacidad" name="capacidad" value="200">
+                    </div>
+                    <div class="form-group">
+                        <label for="mesas">Número de Mesas</label>
+                        <input type="number" id="mesas" name="mesas" value="20">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="precio">Precio por Hora</label>
+                        <input type="number" id="precio" name="precio" value="150">
+                    </div>
+                    <div class="form-group">
+                        <label for="estado">Estado</label>
+                        <select id="estado" name="estado">
+                            <option value="disponible" selected>Disponible</option>
+                            <option value="ocupado">Ocupado</option>
+                            <option value="mantenimiento">Mantenimiento</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group full-width features-group">
+                    <label>Características</label>
+                    <div class="checkbox-grid">
+                        <label class="checkbox-item"><input type="checkbox" name="feature" value="ac" checked> Aire Acondicionado</label>
+                        <label class="checkbox-item"><input type="checkbox" name="feature" value="sonido"> Sistema de Sonido</label>
+                        <label class="checkbox-item"><input type="checkbox" name="feature" value="led" checked> Iluminación LED</label>
+                        <label class="checkbox-item"><input type="checkbox" name="feature" value="cocina"> Cocina</label>
+                        <label class="checkbox-item"><input type="checkbox" name="feature" value="estacionamiento"> Estacionamiento</label>
+                        <label class="checkbox-item"><input type="checkbox" name="feature" value="wifi" checked> WiFi</label>
+                    </div>
+                </div>
+
+                <div class="form-actions full-width">
+                    <button type="submit" class="btn primary-btn">Guardar Cambios</button>
+                    <button type="button" class="btn secondary-btn">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

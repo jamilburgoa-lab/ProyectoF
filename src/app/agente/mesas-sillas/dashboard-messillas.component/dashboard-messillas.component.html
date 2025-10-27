@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Mesas y Sillas</title>
+    
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li class="nav-item">
+                     <a href="dasboard-agente" style="text-decoration: none; color: inherit;">
+                     <span class="icon">🏠</span> Dashboard
+                    </a>
+                    </li>
+                    <li class="nav-item"><span class="icon">🗓️</span> Mis Eventos</li>
+                    <li class="nav-item"><span class="icon">🏛️</span> Salones</li>
+                    <li class="nav-item current-page"><span class="icon">🪑</span> Mesas y Sillas</li>
+                    <li class="nav-item"><span class="icon">🧺</span> Mantelería</li>
+                    <li class="nav-item"><span class="icon">🎫</span> Venta de Boletos</li>
+                    <li class="nav-item"><span class="icon">✅</span> Control de Asistencia</li>
+                    <li class="nav-item"><span class="icon">📢</span> Publicidad</li>
+                    <li class="nav-item"><span class="icon">↩️</span> Devolución de Salón</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Gestión de Mesas y Sillas por Salón</h1>
+            </header>
+
+            <div class="salon-list">
+                <div class="salon-card">
+                    <div class="card-header available">
+                        <h2>Salón Cristal</h2>
+                        <span class="status available">Disponible</span>
+                    </div>
+
+                    <div class="inventory-section blue-section">
+                        <div class="section-title">
+                            <span class="icon">🔵</span> Mesas Redondas
+                            <button class="view-btn">Ver</button>
+                        </div>
+                        <div class="section-stats">
+                            <p>8 personas: **12** &nbsp; | &nbsp; Disponibles: **16**</p>
+                            <p>10 personas: **6** &nbsp; | &nbsp; En uso: **2**</p>
+                        </div>
+                        <button class="add-btn">+ Agregar Mesa</button>
+                    </div>
+
+                    <div class="inventory-section green-section">
+                        <div class="section-title">
+                            <span class="icon">🟩</span> Mesas Rectangulares
+                            <button class="view-btn">Ver</button>
+                        </div>
+                        <div class="section-stats">
+                            <p>6 personas: **2** &nbsp; | &nbsp; Disponibles: **2**</p>
+                            <p>12 personas: **1** &nbsp; | &nbsp; En uso: **0**</p>
+                        </div>
+                        <button class="add-btn">+ Agregar Mesa</button>
+                    </div>
+
+                    <div class="inventory-section purple-section">
+                        <div class="section-title">
+                            <span class="icon">🟪</span> Sillas
+                            <button class="view-btn">Ver</button>
+                        </div>
+                        <div class="section-stats">
+                            <p>Ejecutivas: **200** &nbsp; | &nbsp; Disponibles: **180**</p>
+                            <p>Plegables: **60** &nbsp; | &nbsp; En uso: **20**</p>
+                        </div>
+                        <button class="add-btn">+ Agregar Sillas</button>
+                    </div>
+                    
+                    <div class="card-actions-bottom">
+                        <button class="layout-btn">Gestionar Layout</button>
+                        <button class="inventory-btn">Ver Inventario Completo</button>
+                    </div>
+                </div>
+
+                <div class="salon-card">
+                    <div class="card-header occupied">
+                        <h2>Salón Imperial</h2>
+                        <span class="status occupied">Ocupado</span>
+                    </div>
+
+                    <div class="inventory-section blue-section">
+                        <div class="section-title">
+                            <span class="icon">🔵</span> Mesas Redondas
+                            <button class="view-btn">Ver</button>
+                        </div>
+                        <div class="section-stats">
+                            <p>8 personas: **18** &nbsp; | &nbsp; Disponibles: **24**</p>
+                            <p>10 personas: **9** &nbsp; | &nbsp; En uso: **3**</p>
+                        </div>
+                        <button class="add-btn">+ Agregar Mesa</button>
+                    </div>
+
+                    <div class="inventory-section green-section">
+                        <div class="section-title">
+                            <span class="icon">🟩</span> Mesas Rectangulares
+                            <button class="view-btn">Ver</button>
+                        </div>
+                        <div class="section-stats">
+                            <p>6 personas: **3** &nbsp; | &nbsp; Disponibles: **3**</p>
+                            <p>12 personas: **1** &nbsp; | &nbsp; En uso: **0**</p>
+                        </div>
+                        <button class="add-btn">+ Agregar Mesa</button>
+                    </div>
+
+                    <div class="inventory-section purple-section">
+                        <div class="section-title">
+                            <span class="icon">🟪</span> Sillas
+                            <button class="view-btn">Ver</button>
+                        </div>
+                        <div class="section-stats">
+                            <p>Ejecutivas: **300** &nbsp; | &nbsp; Disponibles: **270**</p>
+                            <p>Plegables: **90** &nbsp; | &nbsp; En uso: **30**</p>
+                        </div>
+                        <button class="add-btn">+ Agregar Sillas</button>
+                    </div>
+
+                    <div class="card-actions-bottom">
+                        <button class="layout-btn">Gestionar Layout</button>
+                        <button class="inventory-btn">Ver Inventario Completo</button>
+                    </div>
+                </div>
+
+                <div class="salon-card">
+                    <div class="card-header available">
+                        <h2>Salón Rosa</h2>
+                        <span class="status available">Disponible</span>
+                    </div>
+
+                    <div class="inventory-section blue-section">
+                        <div class="section-title">
+                            <span class="icon">🔵</span> Mesas Redondas
+                            <button class="view-btn">Ver</button>
+                        </div>
+                        <div class="section-stats">
+                            <p>8 personas: **9** &nbsp; | &nbsp; Disponibles: **12**</p>
+                            <p>10 personas: **4** &nbsp; | &nbsp; En uso: **1**</p>
+                        </div>
+                        <button class="add-btn">+ Agregar Mesa</button>
+                    </div>
+
+                    <div class="inventory-section green-section">
+                        <div class="section-title">
+                            <span class="icon">🟩</span> Mesas Rectangulares
+                            <button class="view-btn">Ver</button>
+                        </div>
+                        <div class="section-stats">
+                            <p>6 personas: **1** &nbsp; | &nbsp; Disponibles: **1**</p>
+                            <p>12 personas: **0** &nbsp; | &nbsp; En uso: **0**</p>
+                        </div>
+                        <button class="add-btn">+ Agregar Mesa</button>
+                    </div>
+
+                    <div class="inventory-section purple-section">
+                        <div class="section-title">
+                            <span class="icon">🟪</span> Sillas
+                            <button class="view-btn">Ver</button>
+                        </div>
+                        <div class="section-stats">
+                            <p>Ejecutivas: **150** &nbsp; | &nbsp; Disponibles: **135**</p>
+                            <p>Plegables: **45** &nbsp; | &nbsp; En uso: **15**</p>
+                        </div>
+                        <button class="add-btn">+ Agregar Sillas</button>
+                    </div>
+
+                    <div class="card-actions-bottom">
+                        <button class="layout-btn">Gestionar Layout</button>
+                        <button class="inventory-btn">Ver Inventario Completo</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

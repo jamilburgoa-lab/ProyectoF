@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Eventos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+</head>
+<body>
+    <div class="dashboard-container">
+        <div class="sidebar">
+            <div class="logo">
+         <a href="dasboard-agente" style="text-decoration: none; color: inherit;">
+        <i class="fas fa-cube"></i>
+        <span class="logo-text">Dashboard</span>
+            </a>
+        </div>
+            <ul class="menu">
+                <li class="menu-item active">
+                    <i class="fas fa-home"></i>
+                    <span>Dashboard</span>
+                </li>
+                <li class="menu-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Mis Eventos</span>
+                </li>
+                <li class="menu-item">
+                     <a href="dasboardsalon"> <i class="fas fa-building"></i>
+                    <span>Salones</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <i class="fas fa-chair"></i>
+                    <span>Mesas y Sillas</span>
+                </li>
+                <li class="menu-item">
+                    <i class="fas fa-couch"></i>
+                    <span>Mantelería</span>
+                </li>
+                <li class="menu-item">
+                    <i class="fas fa-ticket-alt"></i>
+                    <span>Venta de Boletos</span>
+                </li>
+                <li class="menu-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Control de Asistencia</span>
+                </li>
+                <li class="menu-item">
+                    <i class="fas fa-bullhorn"></i>
+                    <span>Publicidad</span>
+                </li>
+                <li class="menu-item">
+                    <i class="fas fa-undo-alt"></i>
+                    <span>Devolución de Salón</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <header class="header">
+                <h1>Gestión de Eventos</h1>
+                <button class="create-event-btn">
+                    <i class="fas fa-plus"></i> Crear Evento
+                </button>
+            </header>
+
+            <div class="event-cards-container">
+                <div class="event-card">
+                    <div class="event-image-wrapper">
+                        <img src="https://via.placeholder.com/300x180/7e57c2/ffffff?text=Boda+Elegante" alt="Boda Elegante" class="event-image">
+                        <span class="status active">Activo</span>
+                        <button class="view-gallery-btn"><i class="fas fa-image"></i> Ver Galería</button>
+                    </div>
+                    <div class="event-details">
+                        <h3>Boda Elegante</h3>
+                        <p><i class="fas fa-calendar-day"></i> 2024-02-15</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Salón Cristal</p>
+                        <p><i class="fas fa-users"></i> 150 asistentes</p>
+                        <div class="event-actions">
+                            <button class="btn primary"><i class="fas fa-edit"></i> Editar</button>
+                            <button class="btn secondary"><i class="fas fa-cogs"></i> Gestionar</button>
+                            <button class="btn success"><i class="fas fa-copy"></i> Duplicar</button>
+                            <button class="btn danger"><i class="fas fa-trash-alt"></i> Eliminar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-image-wrapper">
+                        <img src="https://via.placeholder.com/300x180/5e35b1/ffffff?text=Fiesta+Corporativa" alt="Fiesta Corporativa" class="event-image">
+                        <span class="status planning">Planificando</span>
+                        <button class="view-gallery-btn"><i class="fas fa-image"></i> Ver Galería</button>
+                    </div>
+                    <div class="event-details">
+                        <h3>Fiesta Corporativa</h3>
+                        <p><i class="fas fa-calendar-day"></i> 2024-02-20</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Salón Imperial</p>
+                        <p><i class="fas fa-users"></i> 200 asistentes</p>
+                        <div class="event-actions">
+                            <button class="btn primary"><i class="fas fa-edit"></i> Editar</button>
+                            <button class="btn secondary"><i class="fas fa-cogs"></i> Gestionar</button>
+                            <button class="btn success"><i class="fas fa-copy"></i> Duplicar</button>
+                            <button class="btn danger"><i class="fas fa-trash-alt"></i> Eliminar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-image-wrapper">
+                        <img src="https://via.placeholder.com/300x180/4527a0/ffffff?text=Quinceañera" alt="Quinceañera" class="event-image">
+                        <span class="status active">Activo</span>
+                        <button class="view-gallery-btn"><i class="fas fa-image"></i> Ver Galería</button>
+                    </div>
+                    <div class="event-details">
+                        <h3>Quinceañera</h3>
+                        <p><i class="fas fa-calendar-day"></i> 2024-02-25</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Salón Rosa</p>
+                        <p><i class="fas fa-users"></i> 100 asistentes</p>
+                        <div class="event-actions">
+                            <button class="btn primary"><i class="fas fa-edit"></i> Editar</button>
+                            <button class="btn secondary"><i class="fas fa-cogs"></i> Gestionar</button>
+                            <button class="btn success"><i class="fas fa-copy"></i> Duplicar</button>
+                            <button class="btn danger"><i class="fas fa-trash-alt"></i> Eliminar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

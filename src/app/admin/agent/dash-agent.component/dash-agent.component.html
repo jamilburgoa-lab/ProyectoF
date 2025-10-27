@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Agentes - Dashboard</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <h2 class="sidebar-title">Dashboard</h2>
+            <nav class="sidebar-nav">
+                <a href="dashboard" class="nav-item">
+                    <i class="fas fa-home"></i> Dashboard
+                </a>
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-users-cog"></i> Gestión de Agentes
+                </a>
+                <a href="dash-usu" class="nav-item">
+                    <i class="fas fa-user-friends"></i> Gestión de Usuarios
+                </a>
+               
+                <a href="#" class="nav-item">
+                    <i class="fas fa-chart-bar"></i> Reportes
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="header-content">
+                <h1>Gestión de Agentes</h1>
+                <button class="add-agent-button">
+                    <i class="fas fa-plus"></i> Agregar Agente
+                </button>
+            </div>
+            
+            <div class="table-container">
+                <table class="agents-table">
+                    <thead>
+                        <tr>
+                            <th>AGENTE</th>
+                            <th>EMAIL</th>
+                            <th>EVENTOS ACTIVOS</th>
+                            <th>ESTADO</th>
+                            <th>ACCIONES</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="agent-name">María García</span></td>
+                            <td>rodri@gmail.com</td>
+                            <td>3</td>
+                            <td>
+                                <span class="status active-status">Activo</span>
+                            </td>
+                            <td>
+                                <a href="#" class="action-link edit-action">Editar</a>
+                                <span class="action-separator">|</span>
+                                <a href="#" class="action-link suspend-action">Suspender</a>
+                            </td>
+                        </tr>
+                        </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

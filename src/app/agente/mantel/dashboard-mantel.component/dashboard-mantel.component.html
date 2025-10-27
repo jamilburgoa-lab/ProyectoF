@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Mantelería</title>
+
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li class="nav-item"><span class="icon">🏠</span> Dashboard</li>
+                    <li class="nav-item"><span class="icon">🗓️</span> Mis Eventos</li>
+                    <li class="nav-item"><span class="icon">🏛️</span> Salones</li>
+                    <li class="nav-item"><span class="icon">🪑</span> Mesas y Sillas</li>
+                    <li class="nav-item current-page"><span class="icon">🧺</span> Mantelería</li>
+                    <li class="nav-item"><span class="icon">🎫</span> Venta de Boletos</li>
+                    <li class="nav-item"><span class="icon">✅</span> Control de Asistencia</li>
+                    <li class="nav-item"><span class="icon">📢</span> Publicidad</li>
+                    <li class="nav-item"><span class="icon">↩️</span> Devolución de Salón</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Gestión de Mantelería por Salón</h1>
+            </header>
+
+            <div class="salon-list">
+                
+                <div class="salon-card">
+                    <div class="card-header">
+                        <h2>Salón Cristal</h2>
+                        <div class="status-actions">
+                            <span class="status available">Disponible</span>
+                            <button class="add-btn purple-add-btn">+ Agregar</button>
+                        </div>
+                    </div>
+                    
+                    <div class="manteleria-grid">
+                        <div class="item-card red-bg">
+                            <h4>Rojos</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **9**</p>
+                            <p>En uso: **2**</p>
+                            <p>En lavado: **1**</p>
+                        </div>
+                        <div class="item-card blue-bg">
+                            <h4>Azules</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **6**</p>
+                            <p>En uso: **3**</p>
+                            <p>En lavado: **0**</p>
+                        </div>
+                        <div class="item-card white-bg">
+                            <h4>Blancos</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **12**</p>
+                            <p>En uso: **4**</p>
+                            <p>En lavado: **1**</p>
+                        </div>
+                        <div class="item-card yellow-bg">
+                            <h4>Dorados</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **5**</p>
+                            <p>En uso: **1**</p>
+                            <p>En lavado: **0**</p>
+                        </div>
+                    </div>
+
+                    <div class="accesorios-section">
+                        <h4>Accesorios de Mesa</h4>
+                        <div class="accesorios-data">
+                            <span>Servilletas<br>**400**</span>
+                            <span>Caminos<br>**20**</span>
+                            <span>Fundas Sillas<br>**200**</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-actions-bottom">
+                        <button class="assign-btn">Asignar a Evento</button>
+                        <button class="history-btn">Historial de Uso</button>
+                    </div>
+                </div>
+
+                <div class="salon-card">
+                    <div class="card-header">
+                        <h2>Salón Imperial</h2>
+                        <div class="status-actions">
+                            <span class="status occupied">Ocupado</span>
+                            <button class="add-btn purple-add-btn">+ Agregar</button>
+                        </div>
+                    </div>
+                    
+                    <div class="manteleria-grid">
+                        <div class="item-card red-bg">
+                            <h4>Rojos</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **12**</p>
+                            <p>En uso: **8**</p>
+                            <p>En lavado: **1**</p>
+                        </div>
+                        <div class="item-card blue-bg">
+                            <h4>Azules</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **9**</p>
+                            <p>En uso: **4**</p>
+                            <p>En lavado: **0**</p>
+                        </div>
+                        <div class="item-card white-bg">
+                            <h4>Blancos</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **18**</p>
+                            <p>En uso: **6**</p>
+                            <p>En lavado: **2**</p>
+                        </div>
+                        <div class="item-card yellow-bg">
+                            <h4>Dorados</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **7**</p>
+                            <p>En uso: **1**</p>
+                            <p>En lavado: **0**</p>
+                        </div>
+                    </div>
+
+                    <div class="accesorios-section">
+                        <h4>Accesorios de Mesa</h4>
+                        <div class="accesorios-data">
+                            <span>Servilletas<br>**600**</span>
+                            <span>Caminos<br>**30**</span>
+                            <span>Fundas Sillas<br>**300**</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-actions-bottom">
+                        <button class="assign-btn">Asignar a Evento</button>
+                        <button class="history-btn">Historial de Uso</button>
+                    </div>
+                </div>
+
+                <div class="salon-card full-width">
+                    <div class="card-header">
+                        <h2>Salón Rosa</h2>
+                        <div class="status-actions">
+                            <span class="status available">Disponible</span>
+                            <button class="add-btn purple-add-btn">+ Agregar</button>
+                        </div>
+                    </div>
+                    
+                    <div class="manteleria-grid">
+                        <div class="item-card red-bg">
+                            <h4>Rojos</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **6**</p>
+                            <p>En uso: **1**</p>
+                            <p>En lavado: **0**</p>
+                        </div>
+                        <div class="item-card blue-bg">
+                            <h4>Azules</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **4**</p>
+                            <p>En uso: **2**</p>
+                            <p>En lavado: **0**</p>
+                        </div>
+                        <div class="item-card white-bg">
+                            <h4>Blancos</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **9**</p>
+                            <p>En uso: **3**</p>
+                            <p>En lavado: **1**</p>
+                        </div>
+                        <div class="item-card yellow-bg">
+                            <h4>Dorados</h4>
+                            <span class="ver-btn">• Ver</span>
+                            <p>Disponibles: **3**</p>
+                            <p>En uso: **0**</p>
+                            <p>En lavado: **0**</p>
+                        </div>
+                    </div>
+
+                    <div class="accesorios-section">
+                        <h4>Accesorios de Mesa</h4>
+                        <div class="accesorios-data">
+                            <span>Servilletas<br>**300**</span>
+                            <span>Caminos<br>**15**</span>
+                            <span>Fundas Sillas<br>**150**</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-actions-bottom">
+                        <button class="assign-btn">Asignar a Evento</button>
+                        <button class="history-btn">Historial de Uso</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

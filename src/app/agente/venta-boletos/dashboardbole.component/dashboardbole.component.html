@@ -1,0 +1,92 @@
+<p>dashboardbole.component works!</p>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venta de Boletos</title>
+    
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li class="nav-item">
+                    <a href="dasboard-agente" style="text-decoration: none; color: inherit;">
+                    <span class="icon">🏠</span> Dashboard
+                    </a>
+                    </li>
+                    <li class="nav-item"><span class="icon">🗓️</span> Mis Eventos</li>
+                    <li class="nav-item"><span class="icon">🏛️</span> Salones</li>
+                    <li class="nav-item"><span class="icon">🪑</span> Mesas y Sillas</li>
+                    <li class="nav-item"><span class="icon">🧺</span> Mantelería</li>
+                    <li class="nav-item current-page"><span class="icon">🎫</span> Venta de Boletos</li>
+                    <li class="nav-item"><span class="icon">✅</span> Control de Asistencia</li>
+                    <li class="nav-item"><span class="icon">📢</span> Publicidad</li>
+                    <li class="nav-item"><span class="icon">↩️</span> Devolución de Salón</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Venta de Boletos</h1>
+                <button class="create-ticket-btn">+ Crear Boleto</button>
+            </header>
+
+            <div class="ticket-list">
+                
+                <div class="ticket-card">
+                    <h3>Boda Elegante</h3>
+                    <p class="ticket-type">VIP - **$150**</p>
+                    <div class="sales-info">
+                        <span class="sold-count">Vendidos: 25/50</span>
+                        <span class="percentage">50.0%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 50.0%;"></div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="action-btn sell-btn">Vender</button>
+                        <button class="action-btn edit-btn">Editar</button>
+                    </div>
+                </div>
+
+                <div class="ticket-card">
+                    <h3>Boda Elegante</h3>
+                    <p class="ticket-type">General - **$80**</p>
+                    <div class="sales-info">
+                        <span class="sold-count">Vendidos: 100/100</span>
+                        <span class="percentage full">100.0%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill full" style="width: 100.0%;"></div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="action-btn sell-btn">Vender</button>
+                        <button class="action-btn edit-btn">Editar</button>
+                    </div>
+                </div>
+
+                <div class="ticket-card">
+                    <h3>Fiesta Corporativa</h3>
+                    <p class="ticket-type">Ejecutivo - **$120**</p>
+                    <div class="sales-info">
+                        <span class="sold-count">Vendidos: 50/200</span>
+                        <span class="percentage">25.0%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 25.0%;"></div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="action-btn sell-btn">Vender</button>
+                        <button class="action-btn edit-btn">Editar</button>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+</body>
+</html>

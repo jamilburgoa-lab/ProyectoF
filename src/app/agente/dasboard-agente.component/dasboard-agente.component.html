@@ -1,0 +1,125 @@
+<p>dasboard-agente.component works!</p>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Event Agente</title>
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <aside class="sidebar">
+            <div class="logo">EventPro</div>
+            <nav class="sidebar-nav">
+                <a href="dashboard" class="nav-item active">
+                    <i class="fas fa-chart-line" style="color: #40c4ff;"></i> Dashboard
+                </a>
+                <a href="dashoboard-event" class="nav-item">
+                    <i class="fas fa-calendar-alt" style="color: #ff6e8a;"></i> Mis Eventos
+                </a>
+                <a href="dasboardsalon" class="nav-item">
+                    <i class="fas fa-building" style="color: #6a5acd;"></i> Salones
+                    </a>
+               <a href="dashboard-messillas" class="nav-item">
+                    <i class="fas fa-chair" style="color: #b05c5c;"></i> Mesas y Sillas
+                </a>
+              <a href="dashboard-mantel" class="nav-item">
+                    <i class="fas fa-tag" style="color: #444;"></i> Mantelería
+                </a>
+                <a href="dashboardbole" class="nav-item">
+                    <i class="fas fa-ticket-alt" style="color: #ffc107;"></i> Venta de Boletos
+                </a>
+                <a href="dashcontrol" class="nav-item">
+                    <i class="fas fa-check-square" style="color: #38c172;"></i> Control de Asistencia
+                </a>
+               <a href="dashpubli" class="nav-item">
+                    <i class="fas fa-bullhorn" style="color: #ff4081;"></i> Publicidad
+                </a>
+                <a href="dashdevo" class="nav-item">
+                    <i class="fas fa-undo-alt" style="color: #42a5f5;"></i> Devolución de Salón
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="dashboard-header">
+                <h2>Dashboard</h2>
+            </header>
+
+            <section class="metrics-section">
+                
+                <div class="metric-card">
+                    <p class="metric-title">Eventos Activos</p>
+                    <div class="metric-data">
+                        <span class="metric-number">2</span>
+                        <i class="fas fa-birthday-cake metric-icon" style="color: #ff007f;"></i>
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <p class="metric-title">Salones Disponibles</p>
+                    <div class="metric-data">
+                        <span class="metric-number">2</span>
+                        <i class="fas fa-building metric-icon" style="color: #6a5acd;"></i>
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <p class="metric-title">Boletos Vendidos</p>
+                    <div class="metric-data">
+                        <span class="metric-number">175</span>
+                        <i class="fas fa-ticket-alt metric-icon" style="color: #ffc107;"></i>
+                    </div>
+                </div>
+
+                <div class="metric-card income-card">
+                    <p class="metric-title">Ingresos del Mes</p>
+                    <div class="metric-data">
+                        <span class="metric-number">$45,230</span>
+                        <i class="fas fa-dollar-sign metric-icon" style="color: #38c172;"></i>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="events-section">
+                <h3>Eventos Recientes</h3>
+                <div class="events-list">
+                    
+                    <div class="event-item">
+                        <div class="event-info">
+                            <p class="event-name">Boda Elegante</p>
+                            <p class="event-detail">2024-02-15 • Salón Cristal</p>
+                        </div>
+                        <span class="event-status status-active">Activo</span>
+                    </div>
+
+                    <div class="event-item">
+                        <div class="event-info">
+                            <p class="event-name">Fiesta Corporativa</p>
+                            <p class="event-detail">2024-02-20 • Salón Imperial</p>
+                        </div>
+                        <span class="event-status status-planning">Planificando</span>
+                    </div>
+
+                    <div class="event-item">
+                        <div class="event-info">
+                            <p class="event-name">Quinceañera</p>
+                            <p class="event-detail">2024-02-25 • Salón Rosa</p>
+                        </div>
+                        <span class="event-status status-active">Activo</span>
+                    </div>
+                    
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>

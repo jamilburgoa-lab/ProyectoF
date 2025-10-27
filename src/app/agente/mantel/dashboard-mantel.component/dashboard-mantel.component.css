@@ -1,0 +1,309 @@
+/* Variables para colores */
+:root {
+    --sidebar-bg-start: #2a1a4a;
+    --sidebar-bg-end: #0a041f;
+    --text-color-light: #f4f4f4;
+    --main-bg: #f7f7f7;
+    --status-available: #4caf50;
+    --status-occupied: #f44336;
+
+    /* Colores específicos de mantelería */
+    --mantel-red-bg: #ffebeb;
+    --mantel-blue-bg: #ebf5ff;
+    --mantel-white-bg: #f7f7f7;
+    --mantel-yellow-bg: #fffbe8;
+    
+    --btn-assign: #9932cc; /* Morado para el botón principal */
+    --btn-history: #555555;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--main-bg);
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ---------------------------------- */
+/* BARRA LATERAL (Sidebar - Estilos base) */
+/* ---------------------------------- */
+
+.sidebar {
+    width: 250px;
+    background: linear-gradient(180deg, var(--sidebar-bg-start) 0%, var(--sidebar-bg-end) 100%);
+    color: var(--text-color-light);
+    padding-top: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+    cursor: pointer;
+    font-size: 16px;
+    opacity: 0.8;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+.nav-item.current-page {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-left: 4px solid var(--text-color-light);
+    padding-left: 21px;
+}
+
+.nav-item .icon {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+/* ---------------------------------- */
+/* CONTENIDO PRINCIPAL */
+/* ---------------------------------- */
+
+.main-content {
+    flex-grow: 1;
+    padding: 30px;
+    background-color: var(--main-bg);
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.main-header h1 {
+    font-size: 28px;
+    color: #333;
+}
+
+.salon-list {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+/* ---------------------------------- */
+/* TARJETAS DE SALÓN (Mantelería) */
+/* ---------------------------------- */
+
+.salon-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: calc(50% - 13px); /* 2 tarjetas por fila en la parte superior */
+    min-width: 400px;
+    overflow: hidden;
+}
+
+.salon-card.full-width {
+    width: 100%; /* El Salón Rosa debajo */
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.card-header h2 {
+    font-size: 20px;
+    color: #333;
+}
+
+.status-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: var(--text-color-light);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status.available {
+    background-color: var(--status-available);
+}
+
+.status.occupied {
+    background-color: var(--status-occupied);
+}
+
+.add-btn {
+    background-color: var(--btn-assign);
+    color: var(--text-color-light);
+    border: none;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* ---------------------------------- */
+/* Grid de Mantelería */
+/* ---------------------------------- */
+
+.manteleria-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Dos columnas de manteles */
+    gap: 1px; /* Para simular las líneas divisorias */
+    border-bottom: 1px solid #eee;
+}
+
+.item-card {
+    padding: 15px;
+    position: relative;
+    border-right: 1px solid #eee; /* Separador vertical */
+    border-bottom: 1px solid #eee; /* Separador horizontal */
+}
+
+/* Eliminar borde derecho en el lado derecho del grid */
+.item-card:nth-child(2n) {
+    border-right: none;
+}
+
+/* Colores de fondo de los ítems */
+.red-bg { background-color: var(--mantel-red-bg); border-left: 4px solid #f44336; }
+.blue-bg { background-color: var(--mantel-blue-bg); border-left: 4px solid #2196f3; }
+.white-bg { background-color: var(--mantel-white-bg); border-left: 4px solid #999; }
+.yellow-bg { background-color: var(--mantel-yellow-bg); border-left: 4px solid #ffc107; }
+
+.item-card h4 {
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.item-card p {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 2px;
+}
+
+.item-card p strong {
+    font-weight: bold;
+    color: #333;
+}
+
+.ver-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 12px;
+    color: #555;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ---------------------------------- */
+/* Accesorios de Mesa */
+/* ---------------------------------- */
+
+.accesorios-section {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.accesorios-section h4 {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.accesorios-data {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+
+.accesorios-data span {
+    line-height: 1.4;
+}
+
+.accesorios-data strong {
+    font-size: 16px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* ---------------------------------- */
+/* Botones Inferiores */
+/* ---------------------------------- */
+
+.card-actions-bottom {
+    display: flex;
+    flex-direction: column;
+    padding: 15px 20px;
+    gap: 10px;
+}
+
+.assign-btn {
+    background-color: var(--btn-assign);
+    color: var(--text-color-light);
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.history-btn {
+    background: none;
+    color: var(--btn-history);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Media Queries para Responsividad */
+@media (max-width: 900px) {
+    .salon-card, .salon-card.full-width {
+        width: 100%; /* 1 tarjeta por fila en móviles/tablets pequeñas */
+        min-width: unset;
+    }
+    .manteleria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .dashboard-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+    }
+    .sidebar nav ul {
+        display: flex;
+        overflow-x: auto;
+    }
+    .nav-item {
+        white-space: nowrap;
+    }
+}

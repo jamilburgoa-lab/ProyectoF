@@ -1,0 +1,23 @@
+/* ================================ */
+/* Estilos Específicos para Edición */
+/* ================================ */
+
+/* Color principal diferente para el botón de Guardar Cambios */
+.primary-btn-edit {
+    background-color: #3b7cff; /* Azul vibrante */
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    border: none;
+}
+
+.primary-btn-edit:hover {
+    background-color: #2b61d4;
+    transform: translateY(-1px);
+}
+
+/* El botón 'Cancelar' usa la clase .secondary-btn-modal ya definida */

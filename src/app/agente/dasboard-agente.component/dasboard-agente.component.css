@@ -1,0 +1,251 @@
+
+:root {
+    --sidebar-bg: #1e1e2d; /* Fondo oscuro de la barra lateral */
+    --sidebar-item-hover: #2c2c40; /* Color al pasar el ratón por el menú */
+    --main-bg: #f4f7f6; /* Fondo ligero del contenido principal */
+    --dashboard-header-bg: linear-gradient(90deg, #3C096C, #7B2CBF, #4361EE); /* Degradado del encabezado */
+    --card-bg: #ffffff;
+    --text-dark: #333333;
+    --text-light: #999999;
+    --purple-main: #7B2CBF;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: var(--main-bg);
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- Barra Lateral (Sidebar) --- */
+.sidebar {
+    width: 250px;
+    background-color: var(--sidebar-bg);
+    color: #f0f0f0;
+    padding: 20px 0;
+    flex-shrink: 0; /* Asegura que la barra lateral no se encoja */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--purple-main); /* Color del logo similar al morado */
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 0 20px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #cccccc;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-item i {
+    margin-right: 12px;
+    font-size: 18px;
+    width: 20px; /* Alineación de iconos */
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background-color: var(--sidebar-item-hover);
+    color: var(--white);
+    border-left: 3px solid var(--purple-main); /* Línea lateral para el activo/hover */
+    padding-left: 17px; /* Compensar por el borde */
+}
+
+/* --- Contenido Principal --- */
+.main-content {
+    flex-grow: 1;
+    padding: 0; /* El padding se aplicará en las secciones internas */
+}
+
+/* Encabezado con Degradado */
+.dashboard-header {
+    /* El mismo degradado morado/azul del diseño inicial */
+    background-image: linear-gradient(90deg, #3C096C, #7B2CBF, #4361EE); 
+    padding: 25px 40px;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-header h2 {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+/* --- Sección de Métricas (Tarjetas Superiores) --- */
+.metrics-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px 40px;
+    margin-top: -40px; /* Superponer ligeramente sobre el encabezado */
+    position: relative;
+    z-index: 1;
+}
+
+.metric-card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.metric-card:hover {
+    transform: translateY(-3px);
+}
+
+.metric-title {
+    font-size: 14px;
+    color: var(--text-light);
+    margin-bottom: 10px;
+}
+
+.metric-data {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.metric-number {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--text-dark);
+}
+
+.metric-icon {
+    font-size: 30px;
+    opacity: 0.8;
+}
+
+/* Estilo especial para la tarjeta de Ingresos (como en la imagen) */
+.income-card .metric-number {
+    color: #38c172; /* Color verde para los ingresos */
+}
+.income-card .metric-icon {
+    font-size: 35px;
+}
+
+/* --- Sección de Eventos Recientes --- */
+.events-section {
+    background-color: var(--card-bg);
+    padding: 30px 40px;
+    margin: 20px 40px 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.events-section h3 {
+    font-size: 22px;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.event-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.event-item:last-child {
+    border-bottom: none;
+}
+
+.event-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.event-detail {
+    font-size: 14px;
+    color: var(--text-light);
+    margin-top: 3px;
+}
+
+.event-status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Colores de estado (tal como en la imagen) */
+.status-active {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-planning {
+    background-color: #ffeeb2;
+    color: #856404;
+}
+
+
+/* --- Media Queries (Para Responsividad básica) --- */
+@media (max-width: 1024px) {
+    .metrics-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        padding: 15px 0;
+    }
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .nav-item {
+        padding: 10px 15px;
+        border-left: none;
+        border-bottom: 3px solid transparent;
+    }
+    .nav-item.active {
+        border-bottom: 3px solid var(--purple-main);
+        border-left: none;
+        padding-left: 15px;
+    }
+    .main-content {
+        padding-top: 20px;
+    }
+    .metrics-section {
+        grid-template-columns: 1fr;
+    }
+    .dashboard-header, .metrics-section, .events-section {
+        padding: 20px;
+        margin: 10px 20px;
+    }
+}

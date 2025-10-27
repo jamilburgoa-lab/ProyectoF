@@ -1,0 +1,155 @@
+/* ================================ */
+/* Estilos Específicos para Gestionar Evento */
+/* ================================ */
+
+/* Ajuste del tamaño del modal para Gestionar Evento */
+.modal-content.manage-content {
+    max-width: 900px; /* Más ancho para las 3 columnas */
+}
+
+/* Contenedor de las tarjetas de gestión con Grid */
+.management-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.management-card {
+    background-color: #f7f7f7; /* Fondo base claro */
+    padding: 25px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 250px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.management-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.management-card p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.card-icon-wrapper {
+    font-size: 40px;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 50%;
+    line-height: 1; /* Para centrar bien el icono */
+}
+
+/* Estilos de las Tarjetas Individuales (Fondo y Icono) */
+
+/* 1. Boletos */
+.management-card.card-tickets { background-color: #e6f0ff; }
+.management-card.card-tickets .card-icon-wrapper { color: #4285f4; }
+
+/* 2. Setup Salón */
+.management-card.card-setup { background-color: #e6f9ed; }
+.management-card.card-setup .card-icon-wrapper { color: #34a853; }
+
+/* 3. Publicidad */
+.management-card.card-ads { background-color: #fcefff; }
+.management-card.card-ads .card-icon-wrapper { color: #a546ff; }
+
+/* 4. Asistencia */
+.management-card.card-assistance { background-color: #fffde6; }
+.management-card.card-assistance .card-icon-wrapper { color: #fbbc05; }
+
+/* 5. Reportes */
+.management-card.card-reports { background-color: #ffe6e6; }
+.management-card.card-reports .card-icon-wrapper { color: #ea4335; }
+
+/* 6. Checklist */
+.management-card.card-checklist { background-color: #f0f4f7; }
+.management-card.card-checklist .card-icon-wrapper { color: #5f6368; }
+
+
+/* Estilos de los Botones de Gestión (manage-btn) */
+.manage-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #fff;
+    transition: opacity 0.3s ease, transform 0.2s ease;
+}
+
+.manage-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Colores de los botones */
+.primary-manage-btn { background-color: #4285f4; } /* Azul */
+.success-manage-btn { background-color: #34a853; } /* Verde */
+.secondary-manage-btn { background-color: #a546ff; } /* Púrpura */
+.warning-manage-btn { background-color: #fbbc05; } /* Amarillo/Mostaza */
+.danger-manage-btn { background-color: #ea4335; } /* Rojo */
+.dark-manage-btn { background-color: #5f6368; } /* Gris Oscuro */
+
+
+/* Información del Evento (Footer) */
+.event-info-footer {
+    padding: 20px;
+    border-radius: var(--border-radius);
+    background-color: #fff;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.event-info-footer h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.info-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.info-details p {
+    font-size: 14px;
+    color: #555;
+    display: flex;
+    align-items: center;
+}
+
+.info-details p i {
+    margin-right: 8px;
+    font-size: 16px;
+    color: var(--primary-btn-bg); /* Usamos el violeta principal para los iconos */
+}
+
+/* Adaptabilidad */
+@media (max-width: 850px) {
+    .management-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .management-cards-grid {
+        grid-template-columns: 1fr;
+    }
+    .info-details {
+        grid-template-columns: 1fr;
+    }
+}

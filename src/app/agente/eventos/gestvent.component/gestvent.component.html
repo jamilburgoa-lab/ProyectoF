@@ -1,0 +1,93 @@
+<div id="manageEventModal" class="modal-overlay">
+  <div class="modal-content manage-content">
+    <div class="modal-header">
+      <h2>Gestionar Evento: Fiesta Corporativa</h2>
+      <button class="close-btn" onclick="closeManageModal()">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <div class="management-cards-grid">
+      <div class="management-card card-tickets">
+        <div class="card-icon-wrapper">
+          <i class="fas fa-ticket-alt"></i>
+        </div>
+        <h3>Gestión de Boletos</h3>
+        <p>Crear, editar y vender boletos para el evento</p>
+        <button class="btn manage-btn primary-manage-btn">Gestionar Boletos</button>
+      </div>
+
+      <div class="management-card card-setup">
+        <div class="card-icon-wrapper">
+          <i class="fas fa-building"></i>
+        </div>
+        <h3>Setup del Salón</h3>
+        <p>Configurar mesas, sillas y mantelería</p>
+        <button class="btn manage-btn success-manage-btn">Configurar Salón</button>
+      </div>
+
+      <div class="management-card card-ads">
+        <div class="card-icon-wrapper">
+          <i class="fas fa-bullhorn"></i>
+        </div>
+        <h3>Publicidad</h3>
+        <p>Crear campañas publicitarias</p>
+        <button class="btn manage-btn secondary-manage-btn">Crear Campaña</button>
+      </div>
+
+      <div class="management-card card-assistance">
+        <div class="card-icon-wrapper">
+          <i class="fas fa-check-square"></i>
+        </div>
+        <h3>Control de Asistencia</h3>
+        <p>Escanear códigos QR y controlar entrada</p>
+        <button class="btn manage-btn warning-manage-btn">Control Asistencia</button>
+      </div>
+
+      <div class="management-card card-reports">
+        <div class="card-icon-wrapper">
+          <i class="fas fa-chart-bar"></i>
+        </div>
+        <h3>Reportes</h3>
+        <p>Ver estadísticas y generar reportes</p>
+        <button class="btn manage-btn danger-manage-btn">Ver Reportes</button>
+      </div>
+
+      <div class="management-card card-checklist">
+        <div class="card-icon-wrapper">
+          <i class="fas fa-clipboard-list"></i>
+        </div>
+        <h3>Checklist</h3>
+        <p>Lista de tareas pendientes</p>
+        <button class="btn manage-btn dark-manage-btn">Ver Checklist</button>
+      </div>
+    </div>
+
+    <div class="event-info-footer">
+      <h3>Información del Evento</h3>
+      <div class="info-details">
+        <p><i class="fas fa-calendar-day"></i> Fecha: 2024-02-20</p>
+        <p><i class="fas fa-users"></i> Asistentes: 200</p>
+        <p><i class="fas fa-map-marker-alt"></i> Salón: Salón Imperial</p>
+        <p><i class="fas fa-chart-line"></i> Estado: Planificando</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Funciones del Modal Gestionar
+  function openManageModal() {
+      document.getElementById('manageEventModal').style.display = 'flex';
+  }
+
+  function closeManageModal() {
+      document.getElementById('manageEventModal').style.display = 'none';
+  }
+
+  // **NOTA:** Para un uso real, deberías llamar a 'openManageModal()'
+  // desde el botón 'Gestionar' de cada tarjeta de evento en el dashboard.
+
+  // Dejamos el modal cerrado por defecto para el ejemplo
+  // closeManageModal();
+</script>

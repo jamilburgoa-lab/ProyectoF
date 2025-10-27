@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Asistencia</title>
+   
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                        <li class="nav-item">
+                        <a href="dasboard-agente" style="text-decoration: none; color: inherit;">
+                         <span class="icon">🏠</span> Dashboard
+                        </a>
+                        </li>
+                    <li class="nav-item"><span class="icon">🗓️</span> Mis Eventos</li>
+                    <li class="nav-item"><span class="icon">🏛️</span> Salones</li>
+                    <li class="nav-item"><span class="icon">🪑</span> Mesas y Sillas</li>
+                    <li class="nav-item"><span class="icon">🧺</span> Mantelería</li>
+                    <li class="nav-item"><span class="icon">🎫</span> Venta de Boletos</li>
+                    <li class="nav-item current-page"><span class="icon">✅</span> Control de Asistencia</li>
+                    <li class="nav-item"><span class="icon">📢</span> Publicidad</li>
+                    <li class="nav-item"><span class="icon">↩️</span> Devolución de Salón</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Control de Asistencia</h1>
+                <div class="event-selector">
+                    <select id="evento-asistencia">
+                        <option value="quinceanera" selected>Quinceañera</option>
+                        <option value="boda">Boda Elegante</option>
+                        <option value="corporativo">Fiesta Corporativa</option>
+                    </select>
+                </div>
+            </header>
+
+            <div class="scanner-section card">
+                <h3>Escáner QR</h3>
+                <div class="scanner-box">
+                    <span class="phone-icon">📱</span>
+                    <p class="instruction">Escanea el código QR</p>
+                    <p class="instruction-detail">Apunta la cámara hacia el código QR del invitado</p>
+                    <button class="activate-btn">Activar Cámara</button>
+                </div>
+            </div>
+
+            <div class="realtime-section">
+                <h3>Asistencia en Tiempo Real</h3>
+                
+                <div class="summary-cards">
+                    <div class="summary-card confirmed-bg">
+                        <p class="value">127</p>
+                        <p class="label">Confirmados</p>
+                    </div>
+                    <div class="summary-card pending-bg">
+                        <p class="value">23</p>
+                        <p class="label">Pendientes</p>
+                    </div>
+                    <div class="summary-card expected-bg">
+                        <p class="value">150</p>
+                        <p class="label">Total Esperado</p>
+                    </div>
+                </div>
+
+                <div class="attendance-list card">
+                    <div class="list-item checked-in">
+                        <span class="guest-name">María González - <span class="ticket-type-vip">VIP</span></span>
+                        <span class="check-in-time">19:30 <span class="check-icon">✅</span></span>
+                    </div>
+                    <div class="list-item checked-in general-type">
+                        <span class="guest-name">Carlos Ruiz - <span class="ticket-type-general">General</span></span>
+                        <span class="check-in-time">19:25 <span class="check-icon">✅</span></span>
+                    </div>
+                    <div class="list-item checked-in">
+                        <span class="guest-name">Ana López - <span class="ticket-type-vip">VIP</span></span>
+                        <span class="check-in-time">19:20 <span class="check-icon">✅</span></span>
+                    </div>
+                    </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

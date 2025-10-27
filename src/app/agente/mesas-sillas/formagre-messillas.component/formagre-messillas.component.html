@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar Mesa Redonda</title>
+   
+</head>
+<body>
+    <div class="modal-backdrop">
+        <div class="modal-content">
+            <header class="modal-header">
+                <h2>Agregar Mesa redonda - Salón Cristal</h2>
+                <button class="close-btn">&times;</button>
+            </header>
+
+            <form class="add-mesa-form">
+                
+                <div class="form-group">
+                    <label for="capacidad">Capacidad de Personas</label>
+                    <select id="capacidad" name="capacidad">
+                        <option value="6" selected>6 personas</option>
+                        <option value="8">8 personas</option>
+                        <option value="10">10 personas</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="cantidad">Cantidad a Agregar</label>
+                    <input type="number" id="cantidad" name="cantidad" value="1">
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn primary-btn">Agregar</button>
+                    <button type="button" class="btn secondary-btn">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
